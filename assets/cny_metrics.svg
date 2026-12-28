@@ -228,13 +228,6 @@
       <animate attributeName="opacity" values="0;1;0" dur="2.5s" begin="3.2s" repeatCount="indefinite"/>
       <animate attributeName="r" values="0.4;1;0.4" dur="2.5s" begin="3.2s" repeatCount="indefinite"/>
     </circle>
-<polygon points="926.5,388 939.5,394.5 926.5,401 913.5,394.5" fill="#4d1c1c" stroke="#6b2a2a" stroke-width="0.4" opacity="0.65"/>
-<polygon points="913.5,394.5 926.5,401 913.5,407.5 900.5,401" fill="#4d1c1c" stroke="#6b2a2a" stroke-width="0.4" opacity="0.65"/>
-<polygon points="900.5,401 913.5,407.5 900.5,414 887.5,407.5" fill="#4d1c1c" stroke="#6b2a2a" stroke-width="0.4" opacity="0.65"/>
-<polygon points="887.5,407.5 900.5,414 887.5,420.5 874.5,414" fill="#4d1c1c" stroke="#6b2a2a" stroke-width="0.4" opacity="0.65"/>
-<polygon points="874.5,414 887.5,420.5 874.5,427 861.5,420.5" fill="#4d1c1c" stroke="#6b2a2a" stroke-width="0.4" opacity="0.65"/>
-<polygon points="861.5,420.5 874.5,427 861.5,433.5 848.5,427" fill="#4d1c1c" stroke="#6b2a2a" stroke-width="0.4" opacity="0.65"/>
-<polygon points="848.5,427 861.5,433.5 848.5,440 835.5,433.5" fill="#4d1c1c" stroke="#6b2a2a" stroke-width="0.4" opacity="0.65"/>
 <polygon points="913.5,381.5 926.5,388 913.5,394.5 900.5,388" fill="#4d1c1c" stroke="#6b2a2a" stroke-width="0.4" opacity="0.65"/>
 <polygon points="900.5,388 913.5,394.5 900.5,401 887.5,394.5" fill="#4d1c1c" stroke="#6b2a2a" stroke-width="0.4" opacity="0.65"/>
 <polygon points="887.5,394.5 900.5,401 887.5,407.5 874.5,401" fill="#4d1c1c" stroke="#6b2a2a" stroke-width="0.4" opacity="0.65"/>
@@ -600,12 +593,20 @@
 <polygon points="185.5,82.5 198.5,89 185.5,95.5 172.5,89" fill="#4d1c1c" stroke="#6b2a2a" stroke-width="0.4" opacity="0.65"/>
 <polygon points="172.5,89 185.5,95.5 172.5,102 159.5,95.5" fill="#4d1c1c" stroke="#6b2a2a" stroke-width="0.4" opacity="0.65"/>
 <polygon points="237.5,43.5 250.5,50 237.5,56.5 224.5,50" fill="#4d1c1c" stroke="#6b2a2a" stroke-width="0.4" opacity="0.65"/>
-<polygon points="237.5,52.94859813084112 250.5,46.44859813084112 250.5,50 237.5,56.5" fill="#5d3417" stroke="#3a210f" stroke-width="0.3"/>
-<polygon points="224.5,46.44859813084112 237.5,52.94859813084112 237.5,56.5 224.5,50" fill="#a25b29" stroke="#74411d" stroke-width="0.3"/>
-<line x1="224.5" y1="46.44859813084112" x2="237.5" y2="52.94859813084112" stroke="#f2ba93" stroke-width="0.8" opacity="0.5"/>
-<polygon points="237.5,39.94859813084112 250.5,46.44859813084112 237.5,52.94859813084112 224.5,46.44859813084112" fill="#eea16b" stroke="#f2ba93" stroke-width="0.5"/>
-<line x1="231" y1="43.19859813084112" x2="244" y2="43.19859813084112" stroke="white" stroke-width="0.6">
+<polygon points="224.5,50 237.5,56.5 224.5,63 211.5,56.5" fill="#4d1c1c" stroke="#6b2a2a" stroke-width="0.4" opacity="0.65"/>
+<polygon points="237.5,48.08878504672897 250.5,41.58878504672897 250.5,50 237.5,56.5" fill="#62501a" stroke="#3d3211" stroke-width="0.3"/>
+<polygon points="224.5,41.58878504672897 237.5,48.08878504672897 237.5,56.5 224.5,50" fill="#ac8c2e" stroke="#7b6421" stroke-width="0.3"/>
+<line x1="224.5" y1="41.58878504672897" x2="237.5" y2="48.08878504672897" stroke="#fae197" stroke-width="0.8" opacity="0.5"/>
+<polygon points="237.5,35.08878504672897 250.5,41.58878504672897 237.5,48.08878504672897 224.5,41.58878504672897" fill="#f8d671" stroke="#fae197" stroke-width="0.5"/>
+<line x1="231" y1="38.33878504672897" x2="244" y2="38.33878504672897" stroke="white" stroke-width="0.6">
       <animate attributeName="opacity" values="0.08;0.25;0.08" dur="6s" begin="0s" repeatCount="indefinite"/>
+    </line>
+<polygon points="224.5,56.271028037383175 237.5,49.771028037383175 237.5,56.5 224.5,63" fill="#62501a" stroke="#3d3211" stroke-width="0.3"/>
+<polygon points="211.5,49.771028037383175 224.5,56.271028037383175 224.5,63 211.5,56.5" fill="#ac8c2e" stroke="#7b6421" stroke-width="0.3"/>
+<line x1="211.5" y1="49.771028037383175" x2="224.5" y2="56.271028037383175" stroke="#fae197" stroke-width="0.8" opacity="0.5"/>
+<polygon points="224.5,43.271028037383175 237.5,49.771028037383175 224.5,56.271028037383175 211.5,49.771028037383175" fill="#f8d671" stroke="#fae197" stroke-width="0.5"/>
+<line x1="218" y1="46.521028037383175" x2="231" y2="46.521028037383175" stroke="white" stroke-width="0.6">
+      <animate attributeName="opacity" values="0.08;0.25;0.08" dur="6s" begin="0.08s" repeatCount="indefinite"/>
     </line>
 <polygon points="250.5,62.81308411214953 263.5,56.31308411214953 263.5,56.5 250.5,63" fill="#4a1212" stroke="#2e0c0c" stroke-width="0.3"/>
 <polygon points="237.5,56.31308411214953 250.5,62.81308411214953 250.5,63 237.5,56.5" fill="#812020" stroke="#5c1717" stroke-width="0.3"/>
@@ -642,18 +643,18 @@
 <line x1="192" y1="75.32476635514018" x2="205" y2="75.32476635514018" stroke="white" stroke-width="0.6">
       <animate attributeName="opacity" values="0.08;0.25;0.08" dur="6s" begin="0.88s" repeatCount="indefinite"/>
     </line>
-<polygon points="185.5,92.69626168224299 198.5,86.19626168224299 198.5,89 185.5,95.5" fill="#5d3417" stroke="#3a210f" stroke-width="0.3"/>
-<polygon points="172.5,86.19626168224299 185.5,92.69626168224299 185.5,95.5 172.5,89" fill="#a25b29" stroke="#74411d" stroke-width="0.3"/>
-<line x1="172.5" y1="86.19626168224299" x2="185.5" y2="92.69626168224299" stroke="#f2ba93" stroke-width="0.8" opacity="0.5"/>
-<polygon points="185.5,79.69626168224299 198.5,86.19626168224299 185.5,92.69626168224299 172.5,86.19626168224299" fill="#eea16b" stroke="#f2ba93" stroke-width="0.5"/>
-<line x1="179" y1="82.94626168224299" x2="192" y2="82.94626168224299" stroke="white" stroke-width="0.6">
+<polygon points="185.5,93.07009345794393 198.5,86.57009345794393 198.5,89 185.5,95.5" fill="#5d3417" stroke="#3a210f" stroke-width="0.3"/>
+<polygon points="172.5,86.57009345794393 185.5,93.07009345794393 185.5,95.5 172.5,89" fill="#a25b29" stroke="#74411d" stroke-width="0.3"/>
+<line x1="172.5" y1="86.57009345794393" x2="185.5" y2="93.07009345794393" stroke="#f2ba93" stroke-width="0.8" opacity="0.5"/>
+<polygon points="185.5,80.07009345794393 198.5,86.57009345794393 185.5,93.07009345794393 172.5,86.57009345794393" fill="#eea16b" stroke="#f2ba93" stroke-width="0.5"/>
+<line x1="179" y1="83.32009345794393" x2="192" y2="83.32009345794393" stroke="white" stroke-width="0.6">
       <animate attributeName="opacity" values="0.08;0.25;0.08" dur="6s" begin="0.96s" repeatCount="indefinite"/>
     </line>
-<polygon points="172.5,96.76635514018692 185.5,90.26635514018692 185.5,95.5 172.5,102" fill="#62501a" stroke="#3d3211" stroke-width="0.3"/>
-<polygon points="159.5,90.26635514018692 172.5,96.76635514018692 172.5,102 159.5,95.5" fill="#ac8c2e" stroke="#7b6421" stroke-width="0.3"/>
-<line x1="159.5" y1="90.26635514018692" x2="172.5" y2="96.76635514018692" stroke="#fae197" stroke-width="0.8" opacity="0.5"/>
-<polygon points="172.5,83.76635514018692 185.5,90.26635514018692 172.5,96.76635514018692 159.5,90.26635514018692" fill="#f8d671" stroke="#fae197" stroke-width="0.5"/>
-<line x1="166" y1="87.01635514018692" x2="179" y2="87.01635514018692" stroke="white" stroke-width="0.6">
+<polygon points="172.5,96.95327102803738 185.5,90.45327102803738 185.5,95.5 172.5,102" fill="#62501a" stroke="#3d3211" stroke-width="0.3"/>
+<polygon points="159.5,90.45327102803738 172.5,96.95327102803738 172.5,102 159.5,95.5" fill="#ac8c2e" stroke="#7b6421" stroke-width="0.3"/>
+<line x1="159.5" y1="90.45327102803738" x2="172.5" y2="96.95327102803738" stroke="#fae197" stroke-width="0.8" opacity="0.5"/>
+<polygon points="172.5,83.95327102803738 185.5,90.45327102803738 172.5,96.95327102803738 159.5,90.45327102803738" fill="#f8d671" stroke="#fae197" stroke-width="0.5"/>
+<line x1="166" y1="87.20327102803738" x2="179" y2="87.20327102803738" stroke="white" stroke-width="0.6">
       <animate attributeName="opacity" values="0.08;0.25;0.08" dur="6s" begin="1.04s" repeatCount="indefinite"/>
     </line>
 <polygon points="263.5,68.3785046728972 276.5,61.87850467289719 276.5,63 263.5,69.5" fill="#571a1a" stroke="#361010" stroke-width="0.3"/>
@@ -978,10 +979,10 @@
 <line x1="296" y1="114.8855140186916" x2="309" y2="114.8855140186916" stroke="white" stroke-width="0.6">
       <animate attributeName="opacity" values="0.08;0.25;0.08" dur="6s" begin="4.72s" repeatCount="indefinite"/>
     </line>
-<polygon points="289.5,130.20093457943926 302.5,123.70093457943925 302.5,128 289.5,134.5" fill="#62501a" stroke="#3d3211" stroke-width="0.3"/>
-<polygon points="276.5,123.70093457943925 289.5,130.20093457943926 289.5,134.5 276.5,128" fill="#ac8c2e" stroke="#7b6421" stroke-width="0.3"/>
-<line x1="276.5" y1="123.70093457943925" x2="289.5" y2="130.20093457943926" stroke="#fae197" stroke-width="0.8" opacity="0.5"/>
-<polygon points="289.5,117.20093457943925 302.5,123.70093457943925 289.5,130.20093457943926 276.5,123.70093457943925" fill="#f8d671" stroke="#fae197" stroke-width="0.5"/>
+<polygon points="289.5,130.20093457943926 302.5,123.70093457943925 302.5,128 289.5,134.5" fill="#5d3417" stroke="#3a210f" stroke-width="0.3"/>
+<polygon points="276.5,123.70093457943925 289.5,130.20093457943926 289.5,134.5 276.5,128" fill="#a25b29" stroke="#74411d" stroke-width="0.3"/>
+<line x1="276.5" y1="123.70093457943925" x2="289.5" y2="130.20093457943926" stroke="#f2ba93" stroke-width="0.8" opacity="0.5"/>
+<polygon points="289.5,117.20093457943925 302.5,123.70093457943925 289.5,130.20093457943926 276.5,123.70093457943925" fill="#eea16b" stroke="#f2ba93" stroke-width="0.5"/>
 <line x1="283" y1="120.45093457943925" x2="296" y2="120.45093457943925" stroke="white" stroke-width="0.6">
       <animate attributeName="opacity" values="0.08;0.25;0.08" dur="6s" begin="4.8s" repeatCount="indefinite"/>
     </line>
@@ -1069,10 +1070,10 @@
 <line x1="335" y1="110.17056074766356" x2="348" y2="110.17056074766356" stroke="white" stroke-width="0.6">
       <animate attributeName="opacity" values="0.08;0.25;0.08" dur="6s" begin="5.76s" repeatCount="indefinite"/>
     </line>
-<polygon points="328.5,136.70093457943926 341.5,130.20093457943926 341.5,134.5 328.5,141" fill="#62501a" stroke="#3d3211" stroke-width="0.3"/>
-<polygon points="315.5,130.20093457943926 328.5,136.70093457943926 328.5,141 315.5,134.5" fill="#ac8c2e" stroke="#7b6421" stroke-width="0.3"/>
-<line x1="315.5" y1="130.20093457943926" x2="328.5" y2="136.70093457943926" stroke="#fae197" stroke-width="0.8" opacity="0.5"/>
-<polygon points="328.5,123.70093457943925 341.5,130.20093457943926 328.5,136.70093457943926 315.5,130.20093457943926" fill="#f8d671" stroke="#fae197" stroke-width="0.5"/>
+<polygon points="328.5,136.70093457943926 341.5,130.20093457943926 341.5,134.5 328.5,141" fill="#5d3417" stroke="#3a210f" stroke-width="0.3"/>
+<polygon points="315.5,130.20093457943926 328.5,136.70093457943926 328.5,141 315.5,134.5" fill="#a25b29" stroke="#74411d" stroke-width="0.3"/>
+<line x1="315.5" y1="130.20093457943926" x2="328.5" y2="136.70093457943926" stroke="#f2ba93" stroke-width="0.8" opacity="0.5"/>
+<polygon points="328.5,123.70093457943925 341.5,130.20093457943926 328.5,136.70093457943926 315.5,130.20093457943926" fill="#eea16b" stroke="#f2ba93" stroke-width="0.5"/>
 <line x1="322" y1="126.95093457943926" x2="335" y2="126.95093457943926" stroke="white" stroke-width="0.6">
       <animate attributeName="opacity" values="0.08;0.25;0.08" dur="6s" begin="5.84s" repeatCount="indefinite"/>
     </line>
@@ -1608,10 +1609,10 @@
 <line x1="517" y1="227.44158878504672" x2="530" y2="227.44158878504672" stroke="white" stroke-width="0.6">
       <animate attributeName="opacity" values="0.08;0.25;0.08" dur="6s" begin="14.24s" repeatCount="indefinite"/>
     </line>
-<polygon points="510.5,240.70093457943926 523.5,234.20093457943926 523.5,238.5 510.5,245" fill="#62501a" stroke="#3d3211" stroke-width="0.3"/>
-<polygon points="497.5,234.20093457943926 510.5,240.70093457943926 510.5,245 497.5,238.5" fill="#ac8c2e" stroke="#7b6421" stroke-width="0.3"/>
-<line x1="497.5" y1="234.20093457943926" x2="510.5" y2="240.70093457943926" stroke="#fae197" stroke-width="0.8" opacity="0.5"/>
-<polygon points="510.5,227.70093457943926 523.5,234.20093457943926 510.5,240.70093457943926 497.5,234.20093457943926" fill="#f8d671" stroke="#fae197" stroke-width="0.5"/>
+<polygon points="510.5,240.70093457943926 523.5,234.20093457943926 523.5,238.5 510.5,245" fill="#5d3417" stroke="#3a210f" stroke-width="0.3"/>
+<polygon points="497.5,234.20093457943926 510.5,240.70093457943926 510.5,245 497.5,238.5" fill="#a25b29" stroke="#74411d" stroke-width="0.3"/>
+<line x1="497.5" y1="234.20093457943926" x2="510.5" y2="240.70093457943926" stroke="#f2ba93" stroke-width="0.8" opacity="0.5"/>
+<polygon points="510.5,227.70093457943926 523.5,234.20093457943926 510.5,240.70093457943926 497.5,234.20093457943926" fill="#eea16b" stroke="#f2ba93" stroke-width="0.5"/>
 <line x1="504" y1="230.95093457943926" x2="517" y2="230.95093457943926" stroke="white" stroke-width="0.6">
       <animate attributeName="opacity" values="0.08;0.25;0.08" dur="6s" begin="14.32s" repeatCount="indefinite"/>
     </line>
@@ -2630,7 +2631,7 @@
 <line x1="829" y1="423.5630841121495" x2="842" y2="423.5630841121495" stroke="white" stroke-width="0.6">
       <animate attributeName="opacity" values="0.08;0.25;0.08" dur="6s" begin="29.6s" repeatCount="indefinite"/>
     </line>
-<path id="horseRunPath" d="M263.5,63 C303.5,73 434.5,189.5 484.5,204.5 C544.5,219.5 606.5,306.5 666.5,326.5 C726.5,346.5 762.5,405.5 822.5,435.5 C852.5,455.5 882.5,460.5 862.5,480.5 L225.5,182 C195.5,162 233.5,93 263.5,63" fill="none" stroke="none"/>
+<path id="horseRunPath" d="M263.5,63 C303.5,73 421.5,183 471.5,198 C531.5,213 593.5,300 653.5,320 C713.5,340 749.5,399 809.5,429 C839.5,449 869.5,454 849.5,474 L225.5,182 C195.5,162 233.5,93 263.5,63" fill="none" stroke="none"/>
 <g opacity="0.92">
       <animateMotion dur="18s" repeatCount="indefinite" rotate="auto">
         <mpath href="#horseRunPath"/>
@@ -2819,13 +2820,13 @@
 <path d="M674,388 l8,0 l0,8 M674,388 l0,8 l8,0" stroke="#ffd700" stroke-width="0.6" fill="none" opacity="0.35"/>
 <path d="M932,388 l8,0 l0,8 M932,388 l0,8 l8,0" stroke="#ffd700" stroke-width="0.6" fill="none" opacity="0.35"/>
 <text x="680" y="200" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#ffd700" font-weight="600">🔥 连续贡献</text>
-<text x="680" y="220" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#d4a574">最长连续 96 天 ∙ 当前 96 天</text>
+<text x="680" y="220" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#d4a574">最长连续 97 天 ∙ 当前 97 天</text>
 <line x1="680" y1="234" x2="920" y2="234" stroke="#ffd700" stroke-width="0.5" opacity="0.2"/>
 <text x="680" y="254" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#ffd700" font-weight="600">📊 每日贡献</text>
-<text x="680" y="274" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#d4a574">单日最高 214 次 ∙ 日均 ~7.65 次</text>
+<text x="680" y="274" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#d4a574">单日最高 214 次 ∙ 日均 ~7.94 次</text>
 <line x1="680" y1="288" x2="920" y2="288" stroke="#ffd700" stroke-width="0.5" opacity="0.2"/>
 <text x="680" y="310" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#ffd700" font-weight="600">🏮 年度总计</text>
-<text class="breathe-pulse" x="680" y="345" font-family="'Noto Serif SC', serif" font-size="32" fill="#ffd700" font-weight="700" filter="url(#glow)">2846</text>
+<text class="breathe-pulse" x="680" y="345" font-family="'Noto Serif SC', serif" font-size="32" fill="#ffd700" font-weight="700" filter="url(#glow)">2905</text>
 <text x="770" y="345" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#d4a574">次贡献</text>
 <text x="680" y="378" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#d4a574" opacity="0.7">少</text>
 <rect x="696" y="369" width="12" height="12" rx="2" fill="#5a2020" stroke="#ffd700" stroke-width="0.3" stroke-opacity="0.3"/>
@@ -2834,16 +2835,16 @@
 <rect x="744" y="369" width="12" height="12" rx="2" fill="#e8823a" stroke="#ffd700" stroke-width="0.3" stroke-opacity="0.3"/>
 <rect x="760" y="369" width="12" height="12" rx="2" fill="#f5c842" stroke="#ffd700" stroke-width="0.3" stroke-opacity="0.3"/>
 <text x="781" y="378" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#d4a574" opacity="0.7">多</text>
-<text x="939.5" y="384" font-family="system-ui, -apple-system, sans-serif" font-size="7" fill="#ffd700" text-anchor="middle" opacity="0.3">十二月</text>
-<text x="887.5" y="358" font-family="system-ui, -apple-system, sans-serif" font-size="7" fill="#ffd700" text-anchor="middle" opacity="0.3">一月</text>
-<text x="835.5" y="332" font-family="system-ui, -apple-system, sans-serif" font-size="7" fill="#ffd700" text-anchor="middle" opacity="0.3">二月</text>
-<text x="770.5" y="299.5" font-family="system-ui, -apple-system, sans-serif" font-size="7" fill="#ffd700" text-anchor="middle" opacity="0.3">三月</text>
-<text x="718.5" y="273.5" font-family="system-ui, -apple-system, sans-serif" font-size="7" fill="#ffd700" text-anchor="middle" opacity="0.3">四月</text>
+<text x="926.5" y="377.5" font-family="system-ui, -apple-system, sans-serif" font-size="7" fill="#ffd700" text-anchor="middle" opacity="0.3">十二月</text>
+<text x="874.5" y="351.5" font-family="system-ui, -apple-system, sans-serif" font-size="7" fill="#ffd700" text-anchor="middle" opacity="0.3">一月</text>
+<text x="822.5" y="325.5" font-family="system-ui, -apple-system, sans-serif" font-size="7" fill="#ffd700" text-anchor="middle" opacity="0.3">二月</text>
+<text x="757.5" y="293" font-family="system-ui, -apple-system, sans-serif" font-size="7" fill="#ffd700" text-anchor="middle" opacity="0.3">三月</text>
+<text x="705.5" y="267" font-family="system-ui, -apple-system, sans-serif" font-size="7" fill="#ffd700" text-anchor="middle" opacity="0.3">四月</text>
 <text x="653.5" y="241" font-family="system-ui, -apple-system, sans-serif" font-size="7" fill="#ffd700" text-anchor="middle" opacity="0.3">五月</text>
-<text x="601.5" y="215" font-family="system-ui, -apple-system, sans-serif" font-size="7" fill="#ffd700" text-anchor="middle" opacity="0.3">六月</text>
-<text x="549.5" y="189" font-family="system-ui, -apple-system, sans-serif" font-size="7" fill="#ffd700" text-anchor="middle" opacity="0.3">七月</text>
+<text x="588.5" y="208.5" font-family="system-ui, -apple-system, sans-serif" font-size="7" fill="#ffd700" text-anchor="middle" opacity="0.3">六月</text>
+<text x="536.5" y="182.5" font-family="system-ui, -apple-system, sans-serif" font-size="7" fill="#ffd700" text-anchor="middle" opacity="0.3">七月</text>
 <text x="484.5" y="156.5" font-family="system-ui, -apple-system, sans-serif" font-size="7" fill="#ffd700" text-anchor="middle" opacity="0.3">八月</text>
-<text x="432.5" y="130.5" font-family="system-ui, -apple-system, sans-serif" font-size="7" fill="#ffd700" text-anchor="middle" opacity="0.3">九月</text>
+<text x="419.5" y="124" font-family="system-ui, -apple-system, sans-serif" font-size="7" fill="#ffd700" text-anchor="middle" opacity="0.3">九月</text>
 <text x="367.5" y="98" font-family="system-ui, -apple-system, sans-serif" font-size="7" fill="#ffd700" text-anchor="middle" opacity="0.3">十月</text>
 <text x="315.5" y="72" font-family="system-ui, -apple-system, sans-serif" font-size="7" fill="#ffd700" text-anchor="middle" opacity="0.3">十一月</text>
 <path d="M340,100 Q368,86 396,75.5 Q410,70.6 424,73.4" stroke="#8b4513" stroke-width="1.75" fill="none" stroke-linecap="round"/>
